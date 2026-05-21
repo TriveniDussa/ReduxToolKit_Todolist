@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+}
+
+.container{
+    max-width: 400px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Heading */
+
+.title{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form */
+
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+form input{
+    flex: 1;
+    padding: 10px;
+}
+
+form button{
+    padding: 10px 15px;
+    border: none;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+/* Todo List */
+
+ul{
+    list-style: none;
+}
+
+li{
+    background-color: #eee;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btns{
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn{
+    background-color: orange;
+}
+
+.delete-btn{
+    background-color: red;
+}
+
+.update-btn{
+    background-color: green;
+}
+
+li button{
+    border: none;
+    padding: 6px 10px;
+    color: rgb(39, 133, 162);
+    cursor: pointer;
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+    form{
+        flex-direction: column;
+    }
+
+    li{
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .btns{
+        justify-content: space-between;
+    }
+}
